@@ -1,2 +1,3 @@
-# paving_slabs
-Paving slabs nodes for Luanti
+# Paving slabs
+
+Paving slabs nodes for Luanti. Created using GIMP.
